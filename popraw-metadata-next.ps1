@@ -1,0 +1,26 @@
+# ASCII-safe script. Run from: C:\Users\Wojtek\box-na-wyjazd
+$projectRoot = (Get-Location).ProviderPath
+$appDir = Join-Path $projectRoot "app"
+$layoutPath = Join-Path $appDir "layout.js"
+
+if (!(Test-Path $appDir)) {
+  Write-Host "ERROR: Run this script from the project folder: C:\Users\Wojtek\box-na-wyjazd" -ForegroundColor Red
+  exit 1
+}
+
+if (Test-Path $layoutPath) {
+  Copy-Item $layoutPath "$layoutPath.backup" -Force
+}
+
+$b64 = "aW1wb3J0ICIuL2dsb2JhbHMuY3NzIjsKCmV4cG9ydCBjb25zdCBtZXRhZGF0YSA9IHsKICBtZXRhZGF0YUJhc2U6IG5ldyBVUkwoImh0dHBzOi8vd3d3Lnd5cG96eWN6YWxuaWFzbW9nb3J6b3cucGwiKSwKICB0aXRsZTogIld5cG/FvHljemFsbmlhIFNtb2dvcnrDs3cgLSBib3h5IGRhY2hvd2UsIGJhZ2HFvG5pa2kgaSBwcnp5Y3plcGtpIiwKICBkZXNjcmlwdGlvbjoKICAgICJXeW5hamVtIGJveMOzdyBkYWNob3d5Y2gsIGJhZ2HFvG5pa8OzdyByb3dlcm93eWNoIG5hIGhhaywgYmVsZWsgaSBwcnp5Y3plcGVrLiBTbW9nb3J6w7N3IDYzLCAyOC0xMzAgU3RvcG5pY2EuIE1vbnRhxbwgZ3JhdGlzLiIsCiAgb3BlbkdyYXBoOiB7CiAgICB0aXRsZTogIld5cG/FvHljemFsbmlhIFNtb2dvcnrDs3ciLAogICAgZGVzY3JpcHRpb246CiAgICAgICJCb3h5IGRhY2hvd2UsIGJhZ2HFvG5pa2kgcm93ZXJvd2UgbmEgaGFrLCBiZWxraSBpIHByenljemVwa2kgbmEgd3luYWplbS4gTW9udGHFvCBncmF0aXMuIiwKICAgIHVybDogImh0dHBzOi8vd3d3Lnd5cG96eWN6YWxuaWFzbW9nb3J6b3cucGwiLAogICAgc2l0ZU5hbWU6ICJXeXBvxbx5Y3phbG5pYSBTbW9nb3J6w7N3IiwKICAgIGltYWdlczogWwogICAgICB7CiAgICAgICAgdXJsOiAiL2dhbGxlcnkvYm94LWRhY2hvd3ktdHlsLmpwZyIsCiAgICAgICAgd2lkdGg6IDEyMDAsCiAgICAgICAgaGVpZ2h0OiA2MzAsCiAgICAgICAgYWx0OiAiU2Ftb2Now7NkIHogYm94ZW0gZGFjaG93eW0iLAogICAgICB9LAogICAgXSwKICAgIGxvY2FsZTogInBsX1BMIiwKICAgIHR5cGU6ICJ3ZWJzaXRlIiwKICB9LAogIHR3aXR0ZXI6IHsKICAgIGNhcmQ6ICJzdW1tYXJ5X2xhcmdlX2ltYWdlIiwKICAgIHRpdGxlOiAiV3lwb8W8eWN6YWxuaWEgU21vZ29yesOzdyIsCiAgICBkZXNjcmlwdGlvbjoKICAgICAgIkJveHkgZGFjaG93ZSwgYmFnYcW8bmlraSByb3dlcm93ZSBuYSBoYWssIGJlbGtpIGkgcHJ6eWN6ZXBraSBuYSB3eW5hamVtLiBNb250YcW8IGdyYXRpcy4iLAogICAgaW1hZ2VzOiBbIi9nYWxsZXJ5L2JveC1kYWNob3d5LXR5bC5qcGciXSwKICB9LAogIHJvYm90czogewogICAgaW5kZXg6IHRydWUsCiAgICBmb2xsb3c6IHRydWUsCiAgfSwKfTsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFJvb3RMYXlvdXQoeyBjaGlsZHJlbiB9KSB7CiAgcmV0dXJuICgKICAgIDxodG1sIGxhbmc9InBsIj4KICAgICAgPGJvZHk+e2NoaWxkcmVufTwvYm9keT4KICAgIDwvaHRtbD4KICApOwp9Cg=="
+$bytes = [System.Convert]::FromBase64String($b64)
+[System.IO.File]::WriteAllBytes($layoutPath, $bytes)
+
+$nextDir = Join-Path $projectRoot ".next"
+if (Test-Path $nextDir) {
+  Remove-Item -Recurse -Force $nextDir
+}
+
+Write-Host "OK: app\layout.js updated. Create Next App metadata removed." -ForegroundColor Green
+Write-Host "Now run: npm run build" -ForegroundColor Cyan
+Write-Host "Then run: git add . ; git commit -m 'Update website metadata' ; git push" -ForegroundColor Cyan
