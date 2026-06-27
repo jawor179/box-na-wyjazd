@@ -1,7 +1,7 @@
-const facebookUrl = "https://www.facebook.com/profile.php?id=100028295660625";
+﻿const facebookUrl = "https://www.facebook.com/profile.php?id=100028295660625";
 const phoneNumber = "668 384 139";
 const phoneHref = "tel:+48668384139";
-const streetAddress = "Smogorzów 63, 28-130 Stopnica";
+const streetAddress = "SmogorzĂłw 63, 28-130 Stopnica";
 const googleMapsUrl =
   "https://www.google.com/maps/search/?api=1&query=Smogorz%C3%B3w%2063%2C%2028-130%20Stopnica";
 const googleMapsEmbedUrl =
@@ -10,22 +10,22 @@ const googleMapsEmbedUrl =
 const products = [
   {
     name: "Boxy dachowe",
-    price: "od 40 zł / doba",
-    description: "Więcej miejsca na bagaże, torby, wózek i sprzęt na rodzinny wyjazd.",
+    price: "od 40 zĹ‚ / doba",
+    description: "WiÄ™cej miejsca na bagaĹĽe, torby, wĂłzek i sprzÄ™t na rodzinny wyjazd.",
     image: "/gallery/box-dachowy-auto.jpg",
     badge: "na urlop",
   },
   {
-    name: "Bagażniki rowerowe na hak",
+    name: "BagaĹĽniki rowerowe na hak",
     price: "zapytaj o termin",
-    description: "Wygodny przewóz rowerów na weekend, urlop albo rodzinny wypad.",
+    description: "Wygodny przewĂłz rowerĂłw na weekend, urlop albo rodzinny wypad.",
     image: "/gallery/bagaznik-rowerowy.jpg",
     badge: "na rowery",
   },
   {
     name: "Przyczepki",
     price: "zapytaj o termin",
-    description: "Do większego transportu, ogrodu, przeprowadzki albo przewiezienia sprzętu.",
+    description: "Do wiÄ™kszego transportu, ogrodu, przeprowadzki albo przewiezienia sprzÄ™tu.",
     image: "/gallery/przyczepki.jpg",
     badge: "do transportu",
   },
@@ -34,22 +34,22 @@ const products = [
     price: "zapytaj o termin",
     description: "Podstawa pod box dachowy i inne akcesoria montowane na dachu auta.",
     image: "/gallery/box-dachowy-tyl.jpg",
-    badge: "do montażu",
+    badge: "do montaĹĽu",
   },
 ];
 
 const gallery = [
   { src: "/gallery/box-dachowy-auto.jpg", title: "Box dachowy na aucie" },
-  { src: "/gallery/przyczepki.jpg", title: "Przyczepki z plandeką" },
-  { src: "/gallery/bagaznik-rowerowy.jpg", title: "Bagażnik rowerowy na hak" },
+  { src: "/gallery/przyczepki.jpg", title: "Przyczepki z plandekÄ…" },
+  { src: "/gallery/bagaznik-rowerowy.jpg", title: "BagaĹĽnik rowerowy na hak" },
   { src: "/gallery/box-dachowy-tyl.jpg", title: "Box dachowy Thule" },
-];
+ { src: "/gallery/box-rower-dach-1.jpg", title: "Box i rower na dachu" }, { src: "/gallery/box-rowery-auto-2.jpg", title: "Box dachowy i rowery na aucie" }, { src: "/gallery/rowery-przyczepka-3.jpg", title: "Rowery i hol rowerowy" },];
 
 const benefits = [
-  "Montaż gratis",
-  "Od 40 zł / doba",
+  "MontaĹĽ gratis",
+  "Od 40 zĹ‚ / doba",
   "Kaucja zwrotna",
-  "Rabaty przy dłuższym wynajmie",
+  "Rabaty przy dĹ‚uĹĽszym wynajmie",
 ];
 
 export default function Home() {
@@ -83,17 +83,17 @@ export default function Home() {
         <div className="relative mx-auto grid max-w-6xl gap-10 px-6 py-12 md:grid-cols-[1fr_0.9fr] md:items-center md:py-20">
           <div>
             <p className="mb-5 inline-flex rounded-full border border-lime-300/40 bg-white/10 px-4 py-2 text-sm font-bold text-lime-200 backdrop-blur">
-              Smogorzów 63 • 28-130 Stopnica
+              SmogorzĂłw 63 â€˘ 28-130 Stopnica
             </p>
 
             <h1 className="text-5xl font-black leading-tight tracking-tight md:text-7xl">
-              Więcej miejsca <br />
-              <span className="text-lime-400">na każdy wyjazd.</span>
+              WiÄ™cej miejsca <br />
+              <span className="text-lime-400">na kaĹĽdy wyjazd.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-slate-200">
-              Wypożycz box dachowy, bagażnik rowerowy na hak, belki albo przyczepkę.
-              Bez kupowania sprzętu na jeden urlop. Montaż masz gratis.
+              WypoĹĽycz box dachowy, bagaĹĽnik rowerowy na hak, belki albo przyczepkÄ™.
+              Bez kupowania sprzÄ™tu na jeden urlop. MontaĹĽ masz gratis.
             </p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -101,7 +101,7 @@ export default function Home() {
                 href={phoneHref}
                 className="rounded-2xl bg-lime-400 px-7 py-5 text-center text-lg font-black text-slate-950 shadow-xl shadow-lime-400/20 transition hover:-translate-y-0.5 hover:bg-lime-300"
               >
-                Zadzwoń: {phoneNumber}
+                ZadzwoĹ„: {phoneNumber}
               </a>
               <a
                 href={facebookUrl}
@@ -116,7 +116,7 @@ export default function Home() {
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {benefits.map((benefit) => (
                 <div key={benefit} className="rounded-2xl border border-white/10 bg-white/10 p-4 font-bold text-slate-100 backdrop-blur">
-                  ✅ {benefit}
+                  âś… {benefit}
                 </div>
               ))}
             </div>
@@ -126,21 +126,21 @@ export default function Home() {
             <div className="overflow-hidden rounded-[1.5rem] bg-slate-950">
               <img
                 src="/gallery/box-dachowy-tyl.jpg"
-                alt="Samochód z boxem dachowym"
+                alt="SamochĂłd z boxem dachowym"
                 className="h-[460px] w-full object-cover"
               />
               <div className="p-6">
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full bg-lime-400 px-3 py-1 text-xs font-black uppercase tracking-wide text-slate-950">
-                    Montaż gratis
+                    MontaĹĽ gratis
                   </span>
                   <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-black uppercase tracking-wide text-white">
-                    Smogorzów
+                    SmogorzĂłw
                   </span>
                 </div>
-                <h2 className="mt-4 text-3xl font-black">Wypożycz i jedź bez stresu</h2>
+                <h2 className="mt-4 text-3xl font-black">WypoĹĽycz i jedĹş bez stresu</h2>
                 <p className="mt-3 text-slate-300">
-                  Przyjedź, dobierz sprzęt, zamontuj na miejscu i ruszaj w drogę.
+                  PrzyjedĹş, dobierz sprzÄ™t, zamontuj na miejscu i ruszaj w drogÄ™.
                 </p>
               </div>
             </div>
@@ -152,9 +152,9 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <div className="max-w-3xl">
             <p className="text-sm font-black uppercase tracking-[0.25em] text-lime-700">Oferta</p>
-            <h2 className="mt-3 text-4xl font-black md:text-5xl">Co możesz wypożyczyć?</h2>
+            <h2 className="mt-3 text-4xl font-black md:text-5xl">Co moĹĽesz wypoĹĽyczyÄ‡?</h2>
             <p className="mt-4 text-lg text-slate-600">
-              Sprzęt na urlop, weekend, przewóz rowerów albo większy transport. Bez przepłacania i bez trzymania wszystkiego w garażu przez cały rok.
+              SprzÄ™t na urlop, weekend, przewĂłz rowerĂłw albo wiÄ™kszy transport. Bez przepĹ‚acania i bez trzymania wszystkiego w garaĹĽu przez caĹ‚y rok.
             </p>
           </div>
 
@@ -189,10 +189,10 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-sm font-black uppercase tracking-[0.25em] text-lime-300">Zdjęcia</p>
-              <h2 className="mt-3 text-4xl font-black md:text-5xl">Zobacz sprzęt</h2>
+              <p className="text-sm font-black uppercase tracking-[0.25em] text-lime-300">ZdjÄ™cia</p>
+              <h2 className="mt-3 text-4xl font-black md:text-5xl">Zobacz sprzÄ™t</h2>
               <p className="mt-3 max-w-2xl text-slate-300">
-                Przesuń zdjęcia w bok. Na telefonie działa jak karuzela.
+                PrzesuĹ„ zdjÄ™cia w bok. Na telefonie dziaĹ‚a jak karuzela.
               </p>
             </div>
             <a
@@ -225,13 +225,13 @@ export default function Home() {
 
       <section className="bg-lime-400 px-6 py-16 text-slate-950">
         <div className="mx-auto max-w-6xl">
-          <h2 className="text-4xl font-black md:text-5xl">Jak to działa?</h2>
+          <h2 className="text-4xl font-black md:text-5xl">Jak to dziaĹ‚a?</h2>
           <div className="mt-10 grid gap-5 md:grid-cols-5">
             {[
-              "Wybierasz sprzęt",
+              "Wybierasz sprzÄ™t",
               "Dzwonisz lub piszesz",
               "Ustalamy termin",
-              "Montaż gratis",
+              "MontaĹĽ gratis",
               "Jedziesz spokojnie",
             ].map((step, index) => (
               <div key={step} className="rounded-3xl bg-white/70 p-6 shadow-sm">
@@ -249,11 +249,11 @@ export default function Home() {
         <div className="mx-auto max-w-4xl rounded-[2rem] bg-white p-8 text-center shadow-xl md:p-12">
           <p className="text-sm font-black uppercase tracking-[0.25em] text-lime-700">Kontakt</p>
           <h2 className="mt-3 text-4xl font-black md:text-5xl">
-            Chcesz zarezerwować termin?
+            Chcesz zarezerwowaÄ‡ termin?
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            Zadzwoń albo napisz wiadomość na Facebooku. Podaj datę, sprzęt, model auta
-            i informację, czy auto ma hak, relingi albo belki.
+            ZadzwoĹ„ albo napisz wiadomoĹ›Ä‡ na Facebooku. Podaj datÄ™, sprzÄ™t, model auta
+            i informacjÄ™, czy auto ma hak, relingi albo belki.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">
@@ -261,7 +261,7 @@ export default function Home() {
               href={phoneHref}
               className="rounded-2xl bg-slate-950 px-7 py-5 text-lg font-black text-white transition hover:bg-slate-800"
             >
-              Zadzwoń: {phoneNumber}
+              ZadzwoĹ„: {phoneNumber}
             </a>
             <a
               href={facebookUrl}
@@ -277,7 +277,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="rounded-2xl border border-slate-300 px-7 py-5 text-lg font-black text-slate-950 transition hover:bg-slate-100"
             >
-              Pokaż na mapie
+              PokaĹĽ na mapie
             </a>
           </div>
 
@@ -294,10 +294,10 @@ export default function Home() {
               <p className="mb-3 inline-flex rounded-full bg-lime-400 px-4 py-2 text-sm font-black text-slate-950">
                 Lokalizacja
               </p>
-              <h2 className="text-4xl font-black md:text-5xl">Odbiór w Smogorzowie 63</h2>
+              <h2 className="text-4xl font-black md:text-5xl">OdbiĂłr w Smogorzowie 63</h2>
               <p className="mt-4 text-lg text-slate-600">
-                Sprzęt możesz odebrać pod adresem {streetAddress}. Przed przyjazdem najlepiej
-                zadzwonić albo napisać na Facebooku, żeby potwierdzić termin i dostępność.
+                SprzÄ™t moĹĽesz odebraÄ‡ pod adresem {streetAddress}. Przed przyjazdem najlepiej
+                zadzwoniÄ‡ albo napisaÄ‡ na Facebooku, ĹĽeby potwierdziÄ‡ termin i dostÄ™pnoĹ›Ä‡.
               </p>
 
               <a
@@ -306,7 +306,7 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex rounded-2xl bg-slate-950 px-7 py-5 font-black text-white transition hover:bg-slate-800"
               >
-                Otwórz w Google Maps
+                OtwĂłrz w Google Maps
               </a>
             </div>
 
@@ -324,8 +324,9 @@ export default function Home() {
       </section>
 
       <footer className="bg-[#07140f] px-6 py-8 text-center text-sm text-slate-400">
-        <p>BoxNaWyjazd • {streetAddress}</p>
+        <p>BoxNaWyjazd â€˘ {streetAddress}</p>
       </footer>
     </main>
   );
 }
+
